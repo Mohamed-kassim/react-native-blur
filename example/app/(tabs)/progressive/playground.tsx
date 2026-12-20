@@ -74,6 +74,7 @@ export default function ProgressivePlayground() {
           startOffset={startOffset}
           blurAmount={blurAmount}
           blurType={blurType}
+          {...({ materialTint: 'transparent' } as object)}
           style={styles.fill}
         />
       }
